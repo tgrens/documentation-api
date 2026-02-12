@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <active>true</active>
+        <api_name>x_bitbw_document_0.DependencyRenderer</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description>Renders an Html Table that holds the application dependencies.</description>
+        <mobile_callable>false</mobile_callable>
+        <name>DependencyRenderer</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[/**
+ * @class DependencyRenderer
+ * @description Renders an Html Table that holds the application dependencies.
+ * @since 11/02/2026
+ * @date  11/02/2026
+ * @version 1.0.0
+ * @author Thomas Grensemann E-Mail: <thomas.grensemann@t-systems.com>
+ *
+ */
+class DependencyRenderer extends DocumentRenderer {
+
+	/*
+	* Generates an Html Table that holds the application dependencies.
+	*
+	* @param {Object} dependencies 
+	*
+	* @returns {String} Hypertext Markup Language
+	*/
+    render(dependencies) {
+        let html = '<p>This app does not have any dependencies.</p>';
+
+        if (!UtilityFunctions.isObjEmpty(dependencies)) {
+			
+            const tableHeader = this._writeTableHeader(dependencies);
+            const tableBody = this._writeTableBody(dependencies);
+            const tableFooter = this._writeTableFooter();
+
+            const builder = new StringBuilder()
+
+            builder.append(tableHeader);
+            builder.append(tableBody);
+            builder.append(tableFooter);
+
+            html = builder.toString();
+        }
+
+        return html;
+    }
+
+    _writeTableHeader(dependencies) {
+		const FIRST_ENTRY = 0;
+        const props = Object.getOwnPropertyNames(dependencies[FIRST_ENTRY]);
+        const builder = new StringBuilder();
+
+        builder.append('<table>');
+        builder.append('<thead>');
+        builder.append('<tr>');
+
+		// eslint-disable-next-line 
+        for (const entry in props) {
+            builder.append('<th>');
+            builder.append(props[entry].toUpperCase());
+            builder.append('</th>');
+        }
+
+        builder.append('</tr>');
+        builder.append('</thead>');
+
+        return builder.toString();
+    }
+
+    _writeTableBody(dependencies) {
+        const builder = new StringBuilder();
+
+        builder.append('<tbody>');
+
+		// eslint-disable-next-line 
+        for (const entry in dependencies) {
+            builder.append('<tr>');
+            const dependency = dependencies[entry];
+
+			// eslint-disable-next-line 
+            for (const property in dependency) {
+                builder.append('<td>');
+                builder.append(dependency[property]);
+                builder.append('</td>');
+            }
+            builder.append('</tr>');
+        }
+
+        builder.append('</tbody>');
+
+        return builder.toString();
+    }
+
+    _writeTableFooter() {
+        const builder = new StringBuilder();
+
+        builder.append('<tfoot>');
+        builder.append('</tfoot>');
+        builder.append('</table>');
+
+        return builder.toString();
+    }
+}]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>Thomas.Grensemann@t-systems.com</sys_created_by>
+        <sys_created_on>2026-02-11 07:39:39</sys_created_on>
+        <sys_id>94ec20b8ad47721065255918e0980edd</sys_id>
+        <sys_mod_count>20</sys_mod_count>
+        <sys_name>DependencyRenderer</sys_name>
+        <sys_package display_value="Documentation API@BITBW" source="x_bitbw_document_0">3da8e074ad47721065255918e0980e97</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Documentation API@BITBW">3da8e074ad47721065255918e0980e97</sys_scope>
+        <sys_update_name>sys_script_include_94ec20b8ad47721065255918e0980edd</sys_update_name>
+        <sys_updated_by>Thomas.Grensemann@t-systems.com</sys_updated_by>
+        <sys_updated_on>2026-02-12 12:04:46</sys_updated_on>
+    </sys_script_include>
+</record_update>

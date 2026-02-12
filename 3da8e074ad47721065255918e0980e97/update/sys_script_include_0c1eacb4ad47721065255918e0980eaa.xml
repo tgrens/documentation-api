@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <active>true</active>
+        <api_name>x_bitbw_document_0.PropertyRenderer</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description>Renders thethe application properties.</description>
+        <mobile_callable>false</mobile_callable>
+        <name>PropertyRenderer</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[/**
+ * @class PropertyRenderer
+ * @description Renders thethe application properties.
+ * @since 11/02/2026
+ * @date  11/02/2026
+ * @version 1.0.0
+ * @author Thomas Grensemann E-Mail: <thomas.grensemann@t-systems.com>
+ *
+ */
+class PropertyRenderer extends DocumentRenderer {
+
+	/*
+	* Renders the application properties.
+	*
+	* @param {Object} appInfo 
+	*
+	* @returns {String} Hypertext Markup Language
+	*/
+    render(properties) {
+        let html = '<p>This app does not have any dependencies.</p>';
+
+        // const properties = Application.getProperties(appInfo);
+
+        if (!UtilityFunctions.isObjEmpty(properties)) {
+			
+			html = new HtmlListGenerator().renderListItems(properties);
+        }
+
+        return html;
+    }
+}]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>Thomas.Grensemann@t-systems.com</sys_created_by>
+        <sys_created_on>2026-02-11 07:39:42</sys_created_on>
+        <sys_id>0c1eacb4ad47721065255918e0980eaa</sys_id>
+        <sys_mod_count>9</sys_mod_count>
+        <sys_name>PropertyRenderer</sys_name>
+        <sys_package display_value="Documentation API@BITBW" source="x_bitbw_document_0">3da8e074ad47721065255918e0980e97</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Documentation API@BITBW">3da8e074ad47721065255918e0980e97</sys_scope>
+        <sys_update_name>sys_script_include_0c1eacb4ad47721065255918e0980eaa</sys_update_name>
+        <sys_updated_by>Thomas.Grensemann@t-systems.com</sys_updated_by>
+        <sys_updated_on>2026-02-12 06:21:50</sys_updated_on>
+    </sys_script_include>
+</record_update>

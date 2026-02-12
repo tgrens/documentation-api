@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <active>true</active>
+        <api_name>x_bitbw_document_0.DescriptionRender</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description>Renders application name and the application version.</description>
+        <mobile_callable>false</mobile_callable>
+        <name>DescriptionRender</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[/**
+ * @class DescriptionRender
+ * @description Renders the application description.
+ * @since 11/02/2026
+ * @date  11/02/2026
+ * @version 1.0.0
+ * @author Thomas Grensemann E-Mail: <thomas.grensemann@t-systems.com>
+ *
+ */
+class DescriptionRender extends DocumentRenderer {
+
+	/*
+	* Contacts the application name and the application version
+	*
+	* @param {Object} appInfo 
+	*
+	* @returns {String} Hypertext Markup Language
+	*/
+	render(appInfo) {
+		let description = '';
+		description = description.concat('<p1>', appInfo.description, '</p1>');
+
+		return description;
+	}
+
+}]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>Thomas.Grensemann@t-systems.com</sys_created_by>
+        <sys_created_on>2026-02-11 07:39:37</sys_created_on>
+        <sys_id>f19c6438ad47721065255918e0980e99</sys_id>
+        <sys_mod_count>13</sys_mod_count>
+        <sys_name>DescriptionRender</sys_name>
+        <sys_package display_value="Documentation API@BITBW" source="x_bitbw_document_0">3da8e074ad47721065255918e0980e97</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Documentation API@BITBW">3da8e074ad47721065255918e0980e97</sys_scope>
+        <sys_update_name>sys_script_include_f19c6438ad47721065255918e0980e99</sys_update_name>
+        <sys_updated_by>Thomas.Grensemann@t-systems.com</sys_updated_by>
+        <sys_updated_on>2026-02-12 09:15:20</sys_updated_on>
+    </sys_script_include>
+</record_update>

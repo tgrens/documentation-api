@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <active>true</active>
+        <api_name>x_bitbw_document_0.Application</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description>Script to fetch the application Data.</description>
+        <mobile_callable>false</mobile_callable>
+        <name>Application</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[/**
+ * @class Application
+ * @description Script to fetch the application Data
+ * @since 09/11/2023
+ * @date  09/11/2023
+ * @version 1.0.0
+ * @author Thomas Grensemann E-Mail: <thomas.grensemann@t-systems.com>
+ *
+ */
+class Application {
+
+    /**
+     * Fetchs application infos.
+     * 
+     * @param {String} application sys_id
+     * 
+     * @returns {Object} appInfo
+     */
+    getInfo(sysId) {
+        const appInfo = {};
+        const record = new GlideRecord('sys_app');
+
+        record.addQuery('sys_id', sysId);
+        record.query();
+
+        if (record.next()) {
+            appInfo.sys_id = sysId;
+            appInfo.name = record.getValue('name');
+            appInfo.version = record.getValue('version');
+            appInfo.scope = record.getValue('scope');
+            appInfo.description = StringDecoder.entityDecode(record.getValue('short_description'));
+        }
+
+        return appInfo;
+    }
+
+    /**
+     * Fetchs application dependencies.
+     * 
+     * @param {Object} application appInfo
+     * 
+     * @returns {Object} dependencies
+     */
+    getDependencies(appInfo) {
+        const dependencies = [];
+        let query = '';
+
+        query = query.concat('sys_package.sys_id=', appInfo.sys_id);
+        const record = new GlideRecord('sys_package_dependency_m2m');
+
+        record.addEncodedQuery(query);
+        record.orderBy('dependency.name');
+        record.query();
+
+        while (record.next()) {
+            const dependency = {};
+
+            dependency.package = record.getDisplayValue('sys_package');
+            dependency.name = record.dependency.name.toString();
+            dependency.version = record.getValue('min_version');
+
+            dependencies.push(dependency);
+        }
+
+        return dependencies;
+    }
+
+    /**
+     * Fetchs application properties.
+     * 
+     * @param {Object} application appInfo
+     * 
+     * @returns {Object} properties
+     */
+    getProperties(appInfo) {
+        const properties = [];
+        let query = '';
+
+        query = query.concat('sys_scope.sys_id=', appInfo.sys_id);
+        const record = new GlideRecord('sys_properties');
+
+        record.addEncodedQuery(query);
+        record.orderBy('name');
+        record.query();
+
+        while (record.next()) {
+            const property = {};
+
+            property.sys_id = record.getUniqueValue();
+            property.table = 'sys_properties';
+            property.name = record.getValue('name');
+            property.description = StringDecoder.entityDecode(record.getValue('description'));
+
+            properties.push(property);
+        }
+
+        return properties;
+    }
+
+    /**
+     * Fetchs application roles.
+     * 
+     * @param {Object} application appInfo
+     * 
+     * @returns {Object} roles
+     */
+    getRoles(appInfo) {
+        const roles = [];
+        let query = '';
+        query = query.concat('sys_scope.sys_id=', appInfo.sys_id);
+
+        const record = new GlideRecord('sys_user_role');
+
+        record.addEncodedQuery(query);
+        record.orderBy('name');
+        record.query();
+
+        while (record.next()) {
+            const role = {};
+
+            role.sys_id = record.getUniqueValue();
+            role.table = 'sys_user_role';
+            role.name = record.getValue('name');
+            role.description = StringDecoder.entityDecode(record.getValue('description'));
+
+            roles.push(role);
+        }
+
+        return roles;
+    }
+
+    /**
+     * Fetchs application scripts.
+     * 
+     * @param {Object} application appInfo
+     * 
+     * @returns {Object} scripts
+     */
+    getScriptIncludes(appInfo) {
+        const scripts = [];
+        let query = '';
+        query = query.concat('sys_scope.sys_id=', appInfo.sys_id);
+		
+        const record = new GlideRecord('sys_script_include');
+
+        record.addEncodedQuery(query);
+        record.orderBy('name');
+        record.query();
+
+        while (record.next()) {
+            const script = {};
+
+            script.sys_id = record.getUniqueValue();
+            script.table = 'sys_script_include';
+            script.name = record.getValue('name');
+            script.description = StringDecoder.entityDecode(record.getValue('description'));
+
+            scripts.push(script);
+        }
+
+        return scripts;
+    }
+}]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>Thomas.Grensemann@t-systems.com</sys_created_by>
+        <sys_created_on>2026-02-11 08:50:17</sys_created_on>
+        <sys_id>4d0fbcfcad87721065255918e0980e41</sys_id>
+        <sys_mod_count>35</sys_mod_count>
+        <sys_name>Application</sys_name>
+        <sys_package display_value="Documentation API@BITBW" source="x_bitbw_document_0">3da8e074ad47721065255918e0980e97</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Documentation API@BITBW">3da8e074ad47721065255918e0980e97</sys_scope>
+        <sys_update_name>sys_script_include_4d0fbcfcad87721065255918e0980e41</sys_update_name>
+        <sys_updated_by>Thomas.Grensemann@t-systems.com</sys_updated_by>
+        <sys_updated_on>2026-02-12 09:17:22</sys_updated_on>
+    </sys_script_include>
+</record_update>
