@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="sys_scope_privilege">
     <sys_scope_privilege action="INSERT_OR_UPDATE">
         <operation>read</operation>
-        <source_scope display_value="Documentation API@BITBW">3da8e074ad47721065255918e0980e97</source_scope>
+        <source_scope display_value="Documentation API">3da8e074ad47721065255918e0980e97</source_scope>
         <status>allowed</status>
         <sys_class_name>sys_scope_privilege</sys_class_name>
         <sys_created_by>Thomas.Grensemann@t-systems.com</sys_created_by>
@@ -9,9 +9,9 @@
         <sys_id>a7177178adcb721065255918e0980e72</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name>sys_script_include</sys_name>
-        <sys_package display_value="Documentation API@BITBW" source="x_bitbw_document_0">3da8e074ad47721065255918e0980e97</sys_package>
+        <sys_package display_value="Documentation API" source="x_bitbw_document_0">3da8e074ad47721065255918e0980e97</sys_package>
         <sys_policy/>
-        <sys_scope display_value="Documentation API@BITBW">3da8e074ad47721065255918e0980e97</sys_scope>
+        <sys_scope display_value="Documentation API">3da8e074ad47721065255918e0980e97</sys_scope>
         <sys_update_name>sys_scope_privilege_a7177178adcb721065255918e0980e72</sys_update_name>
         <sys_updated_by>Thomas.Grensemann@t-systems.com</sys_updated_by>
         <sys_updated_on>2026-02-11 12:45:23</sys_updated_on>

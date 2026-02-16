@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_scope_privilege">
+    <sys_scope_privilege action="DELETE">
+        <operation>read</operation>
+        <source_scope display_value="Documentation API@BITBW">3da8e074ad47721065255918e0980e97</source_scope>
+        <status>allowed</status>
+        <sys_class_name>sys_scope_privilege</sys_class_name>
+        <sys_created_by>Thomas.Grensemann@t-systems.com</sys_created_by>
+        <sys_created_on>2026-02-12 09:55:23</sys_created_on>
+        <sys_id>c7c95ec1d0cfb2907fcf2564507888da</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>sys_ui_page</sys_name>
+        <sys_package display_value="Documentation API@BITBW" source="x_bitbw_document_0">3da8e074ad47721065255918e0980e97</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Documentation API@BITBW">3da8e074ad47721065255918e0980e97</sys_scope>
+        <sys_update_name>sys_scope_privilege_c7c95ec1d0cfb2907fcf2564507888da</sys_update_name>
+        <sys_updated_by>Thomas.Grensemann@t-systems.com</sys_updated_by>
+        <sys_updated_on>2026-02-12 09:55:23</sys_updated_on>
+        <target_name>sys_ui_page</target_name>
+        <target_scope display_value="Global">global</target_scope>
+        <target_type>sys_db_object</target_type>
+    </sys_scope_privilege>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Documentation API">3da8e074ad47721065255918e0980e97</application>
+        <file_path/>
+        <instance_id>98330aca1bbeb1901024eb9b2d4bcb03</instance_id>
+        <instance_name>dev229819</instance_name>
+        <name>sys_scope_privilege_c7c95ec1d0cfb2907fcf2564507888da</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_scope_privilege"><sys_scope_privilege action="INSERT_OR_UPDATE"><operation>read</operation><source_scope display_value="Documentation API@BITBW">3da8e074ad47721065255918e0980e97</source_scope><status>allowed</status><sys_class_name>sys_scope_privilege</sys_class_name><sys_created_by>Thomas.Grensemann@t-systems.com</sys_created_by><sys_created_on>2026-02-12 09:55:23</sys_created_on><sys_id>c7c95ec1d0cfb2907fcf2564507888da</sys_id><sys_mod_count>0</sys_mod_count><sys_name>sys_ui_page</sys_name><sys_package display_value="Documentation API@BITBW" source="x_bitbw_document_0">3da8e074ad47721065255918e0980e97</sys_package><sys_policy/><sys_scope display_value="Documentation API@BITBW">3da8e074ad47721065255918e0980e97</sys_scope><sys_update_name>sys_scope_privilege_c7c95ec1d0cfb2907fcf2564507888da</sys_update_name><sys_updated_by>Thomas.Grensemann@t-systems.com</sys_updated_by><sys_updated_on>2026-02-12 09:55:23</sys_updated_on><target_name>sys_ui_page</target_name><target_scope display_value="Global">global</target_scope><target_type>sys_db_object</target_type></sys_scope_privilege></record_update>]]></payload>
+        <payload_hash>-1993428239</payload_hash>
+        <record_name>sys_ui_page</record_name>
+        <reverted_from/>
+        <source>a8093ac5c383b210ccf9f1d4e401317a</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-12 12:11:46</sys_created_on>
+        <sys_id>bc097ac5c383b210ccf9f1d4e401315b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19c51c3b5a10000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-12 12:11:46</sys_updated_on>
+        <type>Cross scope privilege</type>
+        <update_guid>87c95ec157cfb2903a87aead88b166de</update_guid>
+        <update_guid_history>87c95ec157cfb2903a87aead88b166de:-1993428239</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>Thomas.Grensemann@t-systems.com</sys_created_by>
+        <sys_created_on>2026-02-13 11:05:17</sys_created_on>
+        <sys_db_object display_value="" name="sys_scope_privilege">sys_scope_privilege</sys_db_object>
+        <sys_id>694e1cf1bc734c189436227007e6c6a1</sys_id>
+        <sys_metadata>c7c95ec1d0cfb2907fcf2564507888da</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>sys_ui_page</sys_name>
+        <sys_package display_value="Documentation API" source="x_bitbw_document_0">3da8e074ad47721065255918e0980e97</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Documentation API">3da8e074ad47721065255918e0980e97</sys_scope>
+        <sys_scope_delete display_value="">8a1114e9172a44a2a5e4dfdeb83efd84</sys_scope_delete>
+        <sys_update_name>sys_scope_privilege_c7c95ec1d0cfb2907fcf2564507888da</sys_update_name>
+        <sys_update_version display_value="sys_scope_privilege_c7c95ec1d0cfb2907fcf2564507888da">bc097ac5c383b210ccf9f1d4e401315b</sys_update_version>
+        <sys_updated_by>Thomas.Grensemann@t-systems.com</sys_updated_by>
+        <sys_updated_on>2026-02-13 11:05:17</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
