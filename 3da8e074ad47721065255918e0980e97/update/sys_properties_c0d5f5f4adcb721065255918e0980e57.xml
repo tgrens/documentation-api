@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_properties">
+    <sys_properties action="INSERT_OR_UPDATE">
+        <choices>Debug=debug,Info=info,Warn=warn,Error=error</choices>
+        <description>Controls the verbosity of log output produced by Documentation API@BITBW</description>
+        <ignore_cache>true</ignore_cache>
+        <is_private>false</is_private>
+        <name>x_bitbw_document_0.logging.verbosity</name>
+        <read_roles/>
+        <suffix>logging.verbosity</suffix>
+        <sys_class_name>sys_properties</sys_class_name>
+        <sys_created_by>Thomas.Grensemann@t-systems.com</sys_created_by>
+        <sys_created_on>2026-02-11 12:40:39</sys_created_on>
+        <sys_id>c0d5f5f4adcb721065255918e0980e57</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_bitbw_document_0.logging.verbosity</sys_name>
+        <sys_package display_value="Documentation API@BITBW" source="x_bitbw_document_0">3da8e074ad47721065255918e0980e97</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Documentation API@BITBW">3da8e074ad47721065255918e0980e97</sys_scope>
+        <sys_update_name>sys_properties_c0d5f5f4adcb721065255918e0980e57</sys_update_name>
+        <sys_updated_by>Thomas.Grensemann@t-systems.com</sys_updated_by>
+        <sys_updated_on>2026-02-11 12:40:39</sys_updated_on>
+        <type>choicelist</type>
+        <value>debug</value>
+        <write_roles/>
+    </sys_properties>
+    <sys_translated_text action="delete_multiple" query="documentkey=c0d5f5f4adcb721065255918e0980e57"/>
+</record_update>

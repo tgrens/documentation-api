@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_bitbw_document_0.GlideRecordUitls</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description>GlideRecord helper functions.</description>
+        <mobile_callable>false</mobile_callable>
+        <name>GlideRecordUitls</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[/**
+ * @class DescriptionRender
+ * @description GlideRecord helper functions.
+ * @since 11/02/2026
+ * @date  11/02/2026
+ * @version 1.0.0
+ * @author Thomas Grensemann E-Mail: <thomas.grensemann@t-systems.com>
+ *
+ */
+class GlideRecordUitls {
+
+    /**
+     * @description Returns GlideRecord object from  specified  table and identifier
+     *
+     * @param {String} table The table to be used.
+     * @param {String} column  Name of the instantiated GlideRecord column 
+     * to search for the specified value parameter.
+     * 
+     * @param {String} identifier Value to match.
+     *
+     * @returns {Object} GlideRecord object from  specified  table and identifier
+     */
+    static getRecord(table, column, identifier) {
+        let record = null;
+        const gr = new GlideRecord(table);
+
+        if (gr.get(column, identifier)) {
+            record = gr;
+        }
+
+        return record;
+    }
+
+    /**
+     * @description Returns Glider record object based on the mention condition in the query.
+     *
+     * @param {String} table The table to be used.
+     * @param {String} query Encoded query
+     *
+     * @returns {Object} GlideRecord object from  specified  table and identifier
+     */
+    static getGlideRecordSecure(table, query) {
+        const record = new GlideRecordSecure(table);
+
+        record.addEncodedQuery(query);
+        record.query();
+
+        return record;
+    }
+
+    /**
+     * @description Returns Glider record object based on the mention condition in the query.
+     *
+     * @param {String} table The table to be used.
+     * @param {String} query Encoded query
+     *
+     * @returns {Object} GlideRecord object from  specified  table
+     */
+    static getGlideRecord(table, query) {
+        const record = new GlideRecord(table);
+
+        record.addEncodedQuery(query);
+        record.query();
+
+        return record;
+    }
+
+    /**
+     * @description Returns GlideRecord object based on the mention 
+     * criteria in the query and sorted by mention field
+     *
+     * @param {String} table The table to be used
+     * @param {String} query Encoded query
+     * @param {String} orderBy orderBy column
+     *
+     * @returns {Object} sorted GlideRecord object from specified table
+     */
+    static getOrderedGlideRecord(table, query, orderBy) {
+        const record = new GlideRecord(table);
+
+        record.addEncodedQuery(query);
+        record.orderBy(orderBy);
+        record.query();
+
+        return record;
+    }
+
+
+}]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>Thomas.Grensemann@t-systems.com</sys_created_by>
+        <sys_created_on>2026-02-16 10:28:52</sys_created_on>
+        <sys_id>a097c796e0437a903f3fb7339b812e55</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_name>GlideRecordUitls</sys_name>
+        <sys_package display_value="Documentation API@BITBW" source="x_bitbw_document_0">3da8e074ad47721065255918e0980e97</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Documentation API@BITBW">3da8e074ad47721065255918e0980e97</sys_scope>
+        <sys_update_name>sys_script_include_a097c796e0437a903f3fb7339b812e55</sys_update_name>
+        <sys_updated_by>Thomas.Grensemann@t-systems.com</sys_updated_by>
+        <sys_updated_on>2026-02-16 11:13:54</sys_updated_on>
+    </sys_script_include>
+</record_update>

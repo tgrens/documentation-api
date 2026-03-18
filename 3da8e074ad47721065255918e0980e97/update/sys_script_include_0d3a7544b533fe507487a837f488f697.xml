@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <active>true</active>
+        <api_name>x_bitbw_document_0.ManualTemplate</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>ManualTemplate</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[class ManualTemplate {
+
+    static getTemplate(scope) {
+        const builder = new x_tg_app_doc_api.StringBuilder();
+
+        builder.append('<?xml version="1.0" encoding="utf-8" ?>').addLineBreake();
+        builder.append('<j:jelly trim="false" xmlns:j="jelly:core" xmlns:g="glide" xmlns:j2="null" xmlns:g2="null">').addLineBreake();
+        builder.addLineBreake();
+        builder.append('<style>').addLineBreake();
+
+        builder.append('table,').addLineBreake();
+        builder.append('th,').addLineBreake();
+
+        builder.append('td').addLineBreake();
+        builder.append('{').addLineBreake();
+        builder.append('border: 1px solid black;').addLineBreake();
+        builder.append('border-collapse: collapse;').addLineBreake();
+        builder.append('padding: 10px;').addLineBreake();
+        builder.append('}').addLineBreake();
+
+        builder.append('div').addLineBreake();
+        builder.append('{').addLineBreake();
+        builder.append('padding-top: 2px;').addLineBreake();
+        builder.append('padding-bottom: 5px;').addLineBreake();
+        builder.append('}').addLineBreake();
+
+        builder.append('</style>').addLineBreake();
+        builder.addLineBreake();
+
+        builder.append('<div style="padding-left: 20px;">').addLineBreake();
+        builder.append('<span style="visibility: hidden;">_CUT_HERE_</span>').addLineBreake();
+        builder.addLineBreake();
+
+        builder.append('<g2:evaluate object="true">').addLineBreake();
+        builder.append('var application = new x_tg_app_doc_api.Application();').addLineBreake();
+        builder.append('</g2:evaluate>').addLineBreake();
+        builder.addLineBreake();
+
+        builder.append('<g2:evaluate object="true">').addLineBreake();
+        builder.append('var appInfo = application.getInfo(');
+        builder.append("'");
+        builder.append(scope);
+        builder.append("'");
+        builder.append(');').addLineBreake();
+        builder.append('</g2:evaluate>').addLineBreake();
+        builder.addLineBreake();
+
+        builder.append('<g2:no_escape>$[new x_tg_app_doc_api.HeaderRender().render(appInfo);]</g2:no_escape>').addLineBreake();
+        builder.addLineBreake();
+
+        builder.append('<h3>Overview</h3>').addLineBreake();
+        builder.append('<g2:no_escape>$[new x_tg_app_doc_api.DescriptionRender().render(appInfo);]</g2:no_escape>').addLineBreake();
+        builder.addLineBreake();
+
+        builder.append('<h3>Dependencies</h3>').addLineBreake();
+        builder.append('<g2:no_escape>$[').addLineBreake();
+        builder.append('var dependencies = application.getDependencies(appInfo)').addLineBreake();
+        builder.append('new x_tg_app_doc_api.DependencyRenderer().render(dependencies);]').addLineBreake();
+        builder.append('</g2:no_escape>').addLineBreake();
+        builder.addLineBreake();
+
+
+        builder.append('<h3>Reference</h3>').addLineBreake();
+        builder.append('<g2:no_escape>$[').addLineBreake();
+        builder.append('var properties = application.getProperties(appInfo)').addLineBreake();
+        builder.append('new x_tg_app_doc_api.PropertyRenderer().render(properties);]').addLineBreake();
+        builder.append('</g2:no_escape>').addLineBreake();
+        builder.addLineBreake();
+
+
+        builder.append('<h4>Roles</h4>').addLineBreake();
+        builder.append('<g2:no_escape>$[').addLineBreake();
+        builder.append('var roles = application.getRoles(appInfo)').addLineBreake();
+        builder.append('new x_tg_app_doc_api.RoleRenderer().render(roles);]').addLineBreake();
+        builder.append('</g2:no_escape>').addLineBreake();
+        builder.addLineBreake();
+
+        builder.append('<h4>Script Includes</h4>').addLineBreake();
+        builder.append('<g2:no_escape>$[').addLineBreake();
+        builder.append('var scripts = application.getScriptIncludes(appInfo)').addLineBreake();
+        builder.append('new x_tg_app_doc_api.ScriptIncludeRenderer().render(scripts);]').addLineBreake();
+        builder.append('</g2:no_escape>').addLineBreake();
+        builder.addLineBreake();
+
+        builder.append('<!-- ############################################################################################### -->').addLineBreake();
+        builder.addLineBreake();
+
+        builder.append('<h2>Technical Release Notes</h2>').addLineBreake();
+        builder.append('<h3>1.0.0 - TODO</h3>').addLineBreake();
+        builder.append('<ol>').addLineBreake();
+        builder.append('<li>[JIRA Number] JIRA Summary').addLineBreake();
+        builder.append('<ul>').addLineBreake();
+        builder.append('<li>Script Include xyz implemented</li>').addLineBreake();
+        builder.append('<li>Script#function() implemented</li>').addLineBreake();
+        builder.append('</ul>').addLineBreake();
+        builder.append('Max Mustermann [max.mustermann@example.com]').addLineBreake();
+        builder.append('</li>').addLineBreake();
+        builder.append('</ol>').addLineBreake();
+        builder.addLineBreake();
+
+        builder.append('<span style="visibility: hidden;">_CUT_HERE_</span>').addLineBreake();
+        builder.append('</div>').addLineBreake();
+        builder.append('</j:jelly>');
+
+        return builder.toString();
+
+    }
+
+}]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>Thomas.Grensemann@t-systems.com</sys_created_by>
+        <sys_created_on>2026-03-18 11:50:46</sys_created_on>
+        <sys_id>0d3a7544b533fe507487a837f488f697</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ManualTemplate</sys_name>
+        <sys_package display_value="Documentation API@BITBW" source="x_bitbw_document_0">3da8e074ad47721065255918e0980e97</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Documentation API@BITBW">3da8e074ad47721065255918e0980e97</sys_scope>
+        <sys_update_name>sys_script_include_0d3a7544b533fe507487a837f488f697</sys_update_name>
+        <sys_updated_by>Thomas.Grensemann@t-systems.com</sys_updated_by>
+        <sys_updated_on>2026-03-18 11:50:46</sys_updated_on>
+    </sys_script_include>
+</record_update>
