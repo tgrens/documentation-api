@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="DELETE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>false</action_delete>
+        <action_insert>true</action_insert>
+        <action_query>false</action_query>
+        <action_update>false</action_update>
+        <active>true</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>sys_app</collection>
+        <condition/>
+        <description/>
+        <execute_function>false</execute_function>
+        <filter_condition table="sys_app">scope!=Global^EQ<item endquery="false" field="scope" goto="false" newquery="false" operator="!=" or="false" value="Global"/>
+            <item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </filter_condition>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>Add dependency</name>
+        <order>200</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[(function executeRule(current, previous /*null when async*/) {
+
+	const scope = current.getUniqueValue();
+	const appInfo = new Application().getInfo(gs.getProperty('x_tg_app_doc_api.app.sys_id'));
+
+    const record = new GlideRecord('sys_package_dependency_m2m');
+    record.initialize();
+
+	record.setValue('min_version', appInfo.version);
+    record.setValue('dependency', appInfo.sys_id);
+	record.setValue('sys_package', scope);
+
+    record.insert();
+
+})(current, previous);]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-13 09:35:19</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>fd6e1fddc3033210ccf9f1d4e40131da</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_name>Add dependency</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="App Doc API" source="x_bitbw_document_0">3da8e074ad47721065255918e0980e97</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="App Doc API">3da8e074ad47721065255918e0980e97</sys_scope>
+        <sys_update_name>sys_script_fd6e1fddc3033210ccf9f1d4e40131da</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-17 06:51:39</sys_updated_on>
+        <template/>
+        <when>after</when>
+    </sys_script>
+    <sys_translated_text action="DELETE" query="documentkey=fd6e1fddc3033210ccf9f1d4e40131da"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Documentation API@BITBW">3da8e074ad47721065255918e0980e97</application>
+        <file_path/>
+        <instance_id>98330aca1bbeb1901024eb9b2d4bcb03</instance_id>
+        <instance_name>dev229819</instance_name>
+        <name>sys_script_fd6e1fddc3033210ccf9f1d4e40131da</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script"&gt;&lt;sys_script action="INSERT_OR_UPDATE"&gt;&lt;abort_action&gt;false&lt;/abort_action&gt;&lt;access&gt;package_private&lt;/access&gt;&lt;action_delete&gt;false&lt;/action_delete&gt;&lt;action_insert&gt;true&lt;/action_insert&gt;&lt;action_query&gt;false&lt;/action_query&gt;&lt;action_update&gt;false&lt;/action_update&gt;&lt;active&gt;true&lt;/active&gt;&lt;add_message&gt;false&lt;/add_message&gt;&lt;advanced&gt;true&lt;/advanced&gt;&lt;change_fields&gt;false&lt;/change_fields&gt;&lt;client_callable&gt;false&lt;/client_callable&gt;&lt;collection&gt;sys_app&lt;/collection&gt;&lt;condition/&gt;&lt;description/&gt;&lt;execute_function&gt;false&lt;/execute_function&gt;&lt;filter_condition table="sys_app"&gt;scope!=Global^EQ&lt;item endquery="false" field="scope" goto="false" newquery="false" operator="!=" or="false" value="Global"/&gt;&lt;item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/&gt;&lt;/filter_condition&gt;&lt;is_rest&gt;false&lt;/is_rest&gt;&lt;message/&gt;&lt;name&gt;Add dependency&lt;/name&gt;&lt;order&gt;200&lt;/order&gt;&lt;priority&gt;100&lt;/priority&gt;&lt;rest_method/&gt;&lt;rest_method_text/&gt;&lt;rest_service/&gt;&lt;rest_service_text/&gt;&lt;rest_variables/&gt;&lt;role_conditions/&gt;&lt;script&gt;&lt;![CDATA[(function executeRule(current, previous /*null when async*/) {
+
+	const scope = current.getUniqueValue();
+	const appInfo = new Application().getInfo(gs.getProperty('x_tg_app_doc_api.app.sys_id'));
+
+    const record = new GlideRecord('sys_package_dependency_m2m');
+    record.initialize();
+
+	record.setValue('min_version', appInfo.version);
+    record.setValue('dependency', appInfo.sys_id);
+	record.setValue('sys_package', scope);
+
+    record.insert();
+
+})(current, previous);]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-02-13 09:35:19&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;fd6e1fddc3033210ccf9f1d4e40131da&lt;/sys_id&gt;&lt;sys_mod_count&gt;6&lt;/sys_mod_count&gt;&lt;sys_name&gt;Add dependency&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="App Doc API" source="x_bitbw_document_0"&gt;3da8e074ad47721065255918e0980e97&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="App Doc API"&gt;3da8e074ad47721065255918e0980e97&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_fd6e1fddc3033210ccf9f1d4e40131da&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-02-17 06:51:39&lt;/sys_updated_on&gt;&lt;template/&gt;&lt;when&gt;after&lt;/when&gt;&lt;/sys_script&gt;&lt;sys_translated_text action="delete_multiple" query="documentkey=fd6e1fddc3033210ccf9f1d4e40131da"/&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>1664896457</payload_hash>
+        <record_name>Add dependency</record_name>
+        <reverted_from/>
+        <source>66981612c3833210ccf9f1d4e4013128</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-17 06:51:39</sys_created_on>
+        <sys_id>dcbf1322c38fb210ccf9f1d4e40131f9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19c6a5e6dae0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-17 06:51:39</sys_updated_on>
+        <type>Business Rule</type>
+        <update_guid>5cbf1322298fb210415f2d16d08eecf8</update_guid>
+        <update_guid_history>5cbf1322298fb210415f2d16d08eecf8:1664896457,5d526fd2580f3210246bd9eba6954a14:900238062,f839e359958332101e88dba2915cde1f:-703211638,823fdb11bf43321028d837809a931ae2:701918545,face9b1177433210fb97e7684c83879e:403420465</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-18 11:55:11</sys_created_on>
+        <sys_db_object display_value="" name="sys_script">sys_script</sys_db_object>
+        <sys_id>e34606b5910e43e897021f279e34a390</sys_id>
+        <sys_metadata>fd6e1fddc3033210ccf9f1d4e40131da</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Add dependency</sys_name>
+        <sys_package display_value="Documentation API@BITBW" source="x_bitbw_document_0">3da8e074ad47721065255918e0980e97</sys_package>
+        <sys_parent display_value="Sys App">0b7480bbe13222108bb2327e62588684</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Documentation API@BITBW">3da8e074ad47721065255918e0980e97</sys_scope>
+        <sys_scope_delete display_value="App Doc API">8a1114e9172a44a2a5e4dfdeb83efd84</sys_scope_delete>
+        <sys_update_name>sys_script_fd6e1fddc3033210ccf9f1d4e40131da</sys_update_name>
+        <sys_update_version display_value="sys_script_fd6e1fddc3033210ccf9f1d4e40131da">dcbf1322c38fb210ccf9f1d4e40131f9</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-18 11:55:11</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

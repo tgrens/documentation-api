@@ -12,7 +12,7 @@
         <script><![CDATA[class ManualTemplate {
 
     static getTemplate(scope) {
-        const builder = new x_tg_app_doc_api.StringBuilder();
+        const builder = new x_bitbw_document_0.StringBuilder();
 
         builder.append('<?xml version="1.0" encoding="utf-8" ?>').addLineBreake();
         builder.append('<j:jelly trim="false" xmlns:j="jelly:core" xmlns:g="glide" xmlns:j2="null" xmlns:g2="null">').addLineBreake();
@@ -43,7 +43,7 @@
         builder.addLineBreake();
 
         builder.append('<g2:evaluate object="true">').addLineBreake();
-        builder.append('var application = new x_tg_app_doc_api.Application();').addLineBreake();
+        builder.append('var application = new x_bitbw_document_0.Application();').addLineBreake();
         builder.append('</g2:evaluate>').addLineBreake();
         builder.addLineBreake();
 
@@ -56,17 +56,17 @@
         builder.append('</g2:evaluate>').addLineBreake();
         builder.addLineBreake();
 
-        builder.append('<g2:no_escape>$[new x_tg_app_doc_api.HeaderRender().render(appInfo);]</g2:no_escape>').addLineBreake();
+        builder.append('<g2:no_escape>$[new x_bitbw_document_0.HeaderRender().render(appInfo);]</g2:no_escape>').addLineBreake();
         builder.addLineBreake();
 
         builder.append('<h3>Overview</h3>').addLineBreake();
-        builder.append('<g2:no_escape>$[new x_tg_app_doc_api.DescriptionRender().render(appInfo);]</g2:no_escape>').addLineBreake();
+        builder.append('<g2:no_escape>$[new x_bitbw_document_0.DescriptionRender().render(appInfo);]</g2:no_escape>').addLineBreake();
         builder.addLineBreake();
 
         builder.append('<h3>Dependencies</h3>').addLineBreake();
         builder.append('<g2:no_escape>$[').addLineBreake();
         builder.append('var dependencies = application.getDependencies(appInfo)').addLineBreake();
-        builder.append('new x_tg_app_doc_api.DependencyRenderer().render(dependencies);]').addLineBreake();
+        builder.append('new x_bitbw_document_0.DependencyRenderer().render(dependencies);]').addLineBreake();
         builder.append('</g2:no_escape>').addLineBreake();
         builder.addLineBreake();
 
@@ -74,7 +74,7 @@
         builder.append('<h3>Reference</h3>').addLineBreake();
         builder.append('<g2:no_escape>$[').addLineBreake();
         builder.append('var properties = application.getProperties(appInfo)').addLineBreake();
-        builder.append('new x_tg_app_doc_api.PropertyRenderer().render(properties);]').addLineBreake();
+        builder.append('new x_bitbw_document_0.PropertyRenderer().render(properties);]').addLineBreake();
         builder.append('</g2:no_escape>').addLineBreake();
         builder.addLineBreake();
 
@@ -82,14 +82,14 @@
         builder.append('<h4>Roles</h4>').addLineBreake();
         builder.append('<g2:no_escape>$[').addLineBreake();
         builder.append('var roles = application.getRoles(appInfo)').addLineBreake();
-        builder.append('new x_tg_app_doc_api.RoleRenderer().render(roles);]').addLineBreake();
+        builder.append('new x_bitbw_document_0.RoleRenderer().render(roles);]').addLineBreake();
         builder.append('</g2:no_escape>').addLineBreake();
         builder.addLineBreake();
 
         builder.append('<h4>Script Includes</h4>').addLineBreake();
         builder.append('<g2:no_escape>$[').addLineBreake();
         builder.append('var scripts = application.getScriptIncludes(appInfo)').addLineBreake();
-        builder.append('new x_tg_app_doc_api.ScriptIncludeRenderer().render(scripts);]').addLineBreake();
+        builder.append('new x_bitbw_document_0.ScriptIncludeRenderer().render(scripts);]').addLineBreake();
         builder.append('</g2:no_escape>').addLineBreake();
         builder.addLineBreake();
 
@@ -122,13 +122,13 @@
         <sys_created_by>Thomas.Grensemann@t-systems.com</sys_created_by>
         <sys_created_on>2026-03-18 11:50:46</sys_created_on>
         <sys_id>0d3a7544b533fe507487a837f488f697</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>2</sys_mod_count>
         <sys_name>ManualTemplate</sys_name>
         <sys_package display_value="Documentation API@BITBW" source="x_bitbw_document_0">3da8e074ad47721065255918e0980e97</sys_package>
         <sys_policy>read</sys_policy>
         <sys_scope display_value="Documentation API@BITBW">3da8e074ad47721065255918e0980e97</sys_scope>
         <sys_update_name>sys_script_include_0d3a7544b533fe507487a837f488f697</sys_update_name>
-        <sys_updated_by>Thomas.Grensemann@t-systems.com</sys_updated_by>
-        <sys_updated_on>2026-03-18 11:50:46</sys_updated_on>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-18 12:14:41</sys_updated_on>
     </sys_script_include>
 </record_update>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_atf_test_suite">
+    <sys_atf_test_suite action="DELETE">
+        <active>true</active>
+        <description/>
+        <input_filter/>
+        <name>Documentation API</name>
+        <parent/>
+        <sn_atf_tg_generated>false</sn_atf_tg_generated>
+        <sys_class_name>sys_atf_test_suite</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-27 06:34:34</sys_created_on>
+        <sys_id>c1abf679c3133210ccf9f1d4e401314b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Documentation API</sys_name>
+        <sys_package display_value="App Doc API" source="x_bitbw_document_0">3da8e074ad47721065255918e0980e97</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="App Doc API">3da8e074ad47721065255918e0980e97</sys_scope>
+        <sys_update_name>sys_atf_test_suite_c1abf679c3133210ccf9f1d4e401314b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-27 06:34:34</sys_updated_on>
+    </sys_atf_test_suite>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Documentation API@BITBW">3da8e074ad47721065255918e0980e97</application>
+        <file_path/>
+        <instance_id>98330aca1bbeb1901024eb9b2d4bcb03</instance_id>
+        <instance_name>dev229819</instance_name>
+        <name>sys_atf_test_suite_c1abf679c3133210ccf9f1d4e401314b</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_atf_test_suite"><sys_atf_test_suite action="INSERT_OR_UPDATE"><active>true</active><description/><input_filter/><name>Documentation API</name><parent/><sn_atf_tg_generated>false</sn_atf_tg_generated><sys_class_name>sys_atf_test_suite</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-02-27 06:34:34</sys_created_on><sys_id>c1abf679c3133210ccf9f1d4e401314b</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Documentation API</sys_name><sys_package display_value="App Doc API" source="x_bitbw_document_0">3da8e074ad47721065255918e0980e97</sys_package><sys_policy/><sys_scope display_value="App Doc API">3da8e074ad47721065255918e0980e97</sys_scope><sys_update_name>sys_atf_test_suite_c1abf679c3133210ccf9f1d4e401314b</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-02-27 06:34:34</sys_updated_on></sys_atf_test_suite></record_update>]]></payload>
+        <payload_hash>-55278554</payload_hash>
+        <record_name>Documentation API</record_name>
+        <reverted_from/>
+        <source>66981612c3833210ccf9f1d4e4013128</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-27 06:34:34</sys_created_on>
+        <sys_id>37abf679c3133210ccf9f1d4e401318e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19c9dce62c60000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-27 06:34:34</sys_updated_on>
+        <type>Test Suite</type>
+        <update_guid>f3abf679a213321078c71365fef1ac8d</update_guid>
+        <update_guid_history>f3abf679a213321078c71365fef1ac8d:-55278554</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-18 11:55:10</sys_created_on>
+        <sys_db_object display_value="" name="sys_atf_test_suite">sys_atf_test_suite</sys_db_object>
+        <sys_id>029f14ffeac14000815e3cb245d24000</sys_id>
+        <sys_metadata>c1abf679c3133210ccf9f1d4e401314b</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Documentation API</sys_name>
+        <sys_package display_value="Documentation API@BITBW" source="x_bitbw_document_0">3da8e074ad47721065255918e0980e97</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Documentation API@BITBW">3da8e074ad47721065255918e0980e97</sys_scope>
+        <sys_scope_delete display_value="App Doc API">8a1114e9172a44a2a5e4dfdeb83efd84</sys_scope_delete>
+        <sys_update_name>sys_atf_test_suite_c1abf679c3133210ccf9f1d4e401314b</sys_update_name>
+        <sys_update_version display_value="sys_atf_test_suite_c1abf679c3133210ccf9f1d4e401314b">37abf679c3133210ccf9f1d4e401318e</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-18 11:55:10</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

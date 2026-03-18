@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="DELETE">
+        <access>public</access>
+        <active>true</active>
+        <api_name>x_tg_app_doc_api.ManualTemplate</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description>UI Page html template</description>
+        <mobile_callable>false</mobile_callable>
+        <name>ManualTemplate</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[class ManualTemplate {
+
+    static getTemplate(scope) {
+        const builder = new x_tg_app_doc_api.StringBuilder();
+
+        builder.append('<?xml version="1.0" encoding="utf-8" ?>').addLineBreake();
+        builder.append('<j:jelly trim="false" xmlns:j="jelly:core" xmlns:g="glide" xmlns:j2="null" xmlns:g2="null">').addLineBreake();
+        builder.addLineBreake();
+        builder.append('<style>').addLineBreake();
+
+        builder.append('table,').addLineBreake();
+        builder.append('th,').addLineBreake();
+
+        builder.append('td').addLineBreake();
+        builder.append('{').addLineBreake();
+        builder.append('border: 1px solid black;').addLineBreake();
+        builder.append('border-collapse: collapse;').addLineBreake();
+        builder.append('padding: 10px;').addLineBreake();
+        builder.append('}').addLineBreake();
+
+        builder.append('div').addLineBreake();
+        builder.append('{').addLineBreake();
+        builder.append('padding-top: 2px;').addLineBreake();
+        builder.append('padding-bottom: 5px;').addLineBreake();
+        builder.append('}').addLineBreake();
+
+        builder.append('</style>').addLineBreake();
+        builder.addLineBreake();
+
+        builder.append('<div style="padding-left: 20px;">').addLineBreake();
+        builder.append('<span style="visibility: hidden;">_CUT_HERE_</span>').addLineBreake();
+        builder.addLineBreake();
+
+        builder.append('<g2:evaluate object="true">').addLineBreake();
+        builder.append('var application = new x_tg_app_doc_api.Application();').addLineBreake();
+        builder.append('</g2:evaluate>').addLineBreake();
+        builder.addLineBreake();
+
+        builder.append('<g2:evaluate object="true">').addLineBreake();
+        builder.append('var appInfo = application.getInfo(');
+        builder.append("'");
+        builder.append(scope);
+        builder.append("'");
+        builder.append(');').addLineBreake();
+        builder.append('</g2:evaluate>').addLineBreake();
+        builder.addLineBreake();
+
+        builder.append('<g2:no_escape>$[new x_tg_app_doc_api.HeaderRender().render(appInfo);]</g2:no_escape>').addLineBreake();
+        builder.addLineBreake();
+
+        builder.append('<h3>Overview</h3>').addLineBreake();
+        builder.append('<g2:no_escape>$[new x_tg_app_doc_api.DescriptionRender().render(appInfo);]</g2:no_escape>').addLineBreake();
+        builder.addLineBreake();
+
+        builder.append('<h3>Dependencies</h3>').addLineBreake();
+        builder.append('<g2:no_escape>$[').addLineBreake();
+        builder.append('var dependencies = application.getDependencies(appInfo)').addLineBreake();
+        builder.append('new x_tg_app_doc_api.DependencyRenderer().render(dependencies);]').addLineBreake();
+        builder.append('</g2:no_escape>').addLineBreake();
+        builder.addLineBreake();
+
+
+        builder.append('<h3>Reference</h3>').addLineBreake();
+        builder.append('<g2:no_escape>$[').addLineBreake();
+        builder.append('var properties = application.getProperties(appInfo)').addLineBreake();
+        builder.append('new x_tg_app_doc_api.PropertyRenderer().render(properties);]').addLineBreake();
+        builder.append('</g2:no_escape>').addLineBreake();
+        builder.addLineBreake();
+
+
+        builder.append('<h4>Roles</h4>').addLineBreake();
+        builder.append('<g2:no_escape>$[').addLineBreake();
+        builder.append('var roles = application.getRoles(appInfo)').addLineBreake();
+        builder.append('new x_tg_app_doc_api.RoleRenderer().render(roles);]').addLineBreake();
+        builder.append('</g2:no_escape>').addLineBreake();
+        builder.addLineBreake();
+
+        builder.append('<h4>Script Includes</h4>').addLineBreake();
+        builder.append('<g2:no_escape>$[').addLineBreake();
+        builder.append('var scripts = application.getScriptIncludes(appInfo)').addLineBreake();
+        builder.append('new x_tg_app_doc_api.ScriptIncludeRenderer().render(scripts);]').addLineBreake();
+        builder.append('</g2:no_escape>').addLineBreake();
+        builder.addLineBreake();
+
+        builder.append('<!-- ############################################################################################### -->').addLineBreake();
+        builder.addLineBreake();
+
+        builder.append('<h2>Technical Release Notes</h2>').addLineBreake();
+        builder.append('<h3>1.0.0 - TODO</h3>').addLineBreake();
+        builder.append('<ol>').addLineBreake();
+        builder.append('<li>[JIRA Number] JIRA Summary').addLineBreake();
+        builder.append('<ul>').addLineBreake();
+        builder.append('<li>Script Include xyz implemented</li>').addLineBreake();
+        builder.append('<li>Script#function() implemented</li>').addLineBreake();
+        builder.append('</ul>').addLineBreake();
+        builder.append('Max Mustermann [max.mustermann@example.com]').addLineBreake();
+        builder.append('</li>').addLineBreake();
+        builder.append('</ol>').addLineBreake();
+        builder.addLineBreake();
+
+        builder.append('<span style="visibility: hidden;">_CUT_HERE_</span>').addLineBreake();
+        builder.append('</div>').addLineBreake();
+        builder.append('</j:jelly>');
+
+        return builder.toString();
+
+    }
+
+}]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-18 10:34:11</sys_created_on>
+        <sys_id>ef86a58cc33b3210ccf9f1d4e401319a</sys_id>
+        <sys_mod_count>16</sys_mod_count>
+        <sys_name>ManualTemplate</sys_name>
+        <sys_package display_value="App Doc API" source="x_bitbw_document_0">3da8e074ad47721065255918e0980e97</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="App Doc API">3da8e074ad47721065255918e0980e97</sys_scope>
+        <sys_update_name>sys_script_include_ef86a58cc33b3210ccf9f1d4e401319a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-18 11:38:49</sys_updated_on>
+    </sys_script_include>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Documentation API@BITBW">3da8e074ad47721065255918e0980e97</application>
+        <file_path/>
+        <instance_id>98330aca1bbeb1901024eb9b2d4bcb03</instance_id>
+        <instance_name>dev229819</instance_name>
+        <name>sys_script_include_ef86a58cc33b3210ccf9f1d4e401319a</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_script_include"&gt;&lt;sys_script_include action="INSERT_OR_UPDATE"&gt;&lt;access&gt;public&lt;/access&gt;&lt;active&gt;true&lt;/active&gt;&lt;api_name&gt;x_tg_app_doc_api.ManualTemplate&lt;/api_name&gt;&lt;caller_access/&gt;&lt;client_callable&gt;false&lt;/client_callable&gt;&lt;description&gt;UI Page html template&lt;/description&gt;&lt;mobile_callable&gt;false&lt;/mobile_callable&gt;&lt;name&gt;ManualTemplate&lt;/name&gt;&lt;sandbox_callable&gt;false&lt;/sandbox_callable&gt;&lt;script&gt;&lt;![CDATA[class ManualTemplate {
+
+    static getTemplate(scope) {
+        const builder = new x_tg_app_doc_api.StringBuilder();
+
+        builder.append('&lt;?xml version="1.0" encoding="utf-8" ?&gt;').addLineBreake();
+        builder.append('&lt;j:jelly trim="false" xmlns:j="jelly:core" xmlns:g="glide" xmlns:j2="null" xmlns:g2="null"&gt;').addLineBreake();
+        builder.addLineBreake();
+        builder.append('&lt;style&gt;').addLineBreake();
+
+        builder.append('table,').addLineBreake();
+        builder.append('th,').addLineBreake();
+
+        builder.append('td').addLineBreake();
+        builder.append('{').addLineBreake();
+        builder.append('border: 1px solid black;').addLineBreake();
+        builder.append('border-collapse: collapse;').addLineBreake();
+        builder.append('padding: 10px;').addLineBreake();
+        builder.append('}').addLineBreake();
+
+        builder.append('div').addLineBreake();
+        builder.append('{').addLineBreake();
+        builder.append('padding-top: 2px;').addLineBreake();
+        builder.append('padding-bottom: 5px;').addLineBreake();
+        builder.append('}').addLineBreake();
+
+        builder.append('&lt;/style&gt;').addLineBreake();
+        builder.addLineBreake();
+
+        builder.append('&lt;div style="padding-left: 20px;"&gt;').addLineBreake();
+        builder.append('&lt;span style="visibility: hidden;"&gt;_CUT_HERE_&lt;/span&gt;').addLineBreake();
+        builder.addLineBreake();
+
+        builder.append('&lt;g2:evaluate object="true"&gt;').addLineBreake();
+        builder.append('var application = new x_tg_app_doc_api.Application();').addLineBreake();
+        builder.append('&lt;/g2:evaluate&gt;').addLineBreake();
+        builder.addLineBreake();
+
+        builder.append('&lt;g2:evaluate object="true"&gt;').addLineBreake();
+        builder.append('var appInfo = application.getInfo(');
+        builder.append("'");
+        builder.append(scope);
+        builder.append("'");
+        builder.append(');').addLineBreake();
+        builder.append('&lt;/g2:evaluate&gt;').addLineBreake();
+        builder.addLineBreake();
+
+        builder.append('&lt;g2:no_escape&gt;$[new x_tg_app_doc_api.HeaderRender().render(appInfo);]&lt;/g2:no_escape&gt;').addLineBreake();
+        builder.addLineBreake();
+
+        builder.append('&lt;h3&gt;Overview&lt;/h3&gt;').addLineBreake();
+        builder.append('&lt;g2:no_escape&gt;$[new x_tg_app_doc_api.DescriptionRender().render(appInfo);]&lt;/g2:no_escape&gt;').addLineBreake();
+        builder.addLineBreake();
+
+        builder.append('&lt;h3&gt;Dependencies&lt;/h3&gt;').addLineBreake();
+        builder.append('&lt;g2:no_escape&gt;$[').addLineBreake();
+        builder.append('var dependencies = application.getDependencies(appInfo)').addLineBreake();
+        builder.append('new x_tg_app_doc_api.DependencyRenderer().render(dependencies);]').addLineBreake();
+        builder.append('&lt;/g2:no_escape&gt;').addLineBreake();
+        builder.addLineBreake();
+
+
+        builder.append('&lt;h3&gt;Reference&lt;/h3&gt;').addLineBreake();
+        builder.append('&lt;g2:no_escape&gt;$[').addLineBreake();
+        builder.append('var properties = application.getProperties(appInfo)').addLineBreake();
+        builder.append('new x_tg_app_doc_api.PropertyRenderer().render(properties);]').addLineBreake();
+        builder.append('&lt;/g2:no_escape&gt;').addLineBreake();
+        builder.addLineBreake();
+
+
+        builder.append('&lt;h4&gt;Roles&lt;/h4&gt;').addLineBreake();
+        builder.append('&lt;g2:no_escape&gt;$[').addLineBreake();
+        builder.append('var roles = application.getRoles(appInfo)').addLineBreake();
+        builder.append('new x_tg_app_doc_api.RoleRenderer().render(roles);]').addLineBreake();
+        builder.append('&lt;/g2:no_escape&gt;').addLineBreake();
+        builder.addLineBreake();
+
+        builder.append('&lt;h4&gt;Script Includes&lt;/h4&gt;').addLineBreake();
+        builder.append('&lt;g2:no_escape&gt;$[').addLineBreake();
+        builder.append('var scripts = application.getScriptIncludes(appInfo)').addLineBreake();
+        builder.append('new x_tg_app_doc_api.ScriptIncludeRenderer().render(scripts);]').addLineBreake();
+        builder.append('&lt;/g2:no_escape&gt;').addLineBreake();
+        builder.addLineBreake();
+
+        builder.append('&lt;!-- ############################################################################################### --&gt;').addLineBreake();
+        builder.addLineBreake();
+
+        builder.append('&lt;h2&gt;Technical Release Notes&lt;/h2&gt;').addLineBreake();
+        builder.append('&lt;h3&gt;1.0.0 - TODO&lt;/h3&gt;').addLineBreake();
+        builder.append('&lt;ol&gt;').addLineBreake();
+        builder.append('&lt;li&gt;[JIRA Number] JIRA Summary').addLineBreake();
+        builder.append('&lt;ul&gt;').addLineBreake();
+        builder.append('&lt;li&gt;Script Include xyz implemented&lt;/li&gt;').addLineBreake();
+        builder.append('&lt;li&gt;Script#function() implemented&lt;/li&gt;').addLineBreake();
+        builder.append('&lt;/ul&gt;').addLineBreake();
+        builder.append('Max Mustermann [max.mustermann@example.com]').addLineBreake();
+        builder.append('&lt;/li&gt;').addLineBreake();
+        builder.append('&lt;/ol&gt;').addLineBreake();
+        builder.addLineBreake();
+
+        builder.append('&lt;span style="visibility: hidden;"&gt;_CUT_HERE_&lt;/span&gt;').addLineBreake();
+        builder.append('&lt;/div&gt;').addLineBreake();
+        builder.append('&lt;/j:jelly&gt;');
+
+        return builder.toString();
+
+    }
+
+}]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_include&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-03-18 10:34:11&lt;/sys_created_on&gt;&lt;sys_id&gt;ef86a58cc33b3210ccf9f1d4e401319a&lt;/sys_id&gt;&lt;sys_mod_count&gt;16&lt;/sys_mod_count&gt;&lt;sys_name&gt;ManualTemplate&lt;/sys_name&gt;&lt;sys_package display_value="App Doc API" source="x_bitbw_document_0"&gt;3da8e074ad47721065255918e0980e97&lt;/sys_package&gt;&lt;sys_policy&gt;read&lt;/sys_policy&gt;&lt;sys_scope display_value="App Doc API"&gt;3da8e074ad47721065255918e0980e97&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_include_ef86a58cc33b3210ccf9f1d4e401319a&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-03-18 11:38:49&lt;/sys_updated_on&gt;&lt;/sys_script_include&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>-1589907907</payload_hash>
+        <record_name>ManualTemplate</record_name>
+        <reverted_from/>
+        <source>66981612c3833210ccf9f1d4e4013128</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-18 11:38:50</sys_created_on>
+        <sys_id>8e877180c3fb3210ccf9f1d4e40131ee</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19d00bdc5a50000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-18 11:38:50</sys_updated_on>
+        <type>Script Include</type>
+        <update_guid>ca87718023fb3210f1aa2e193a4701ed</update_guid>
+        <update_guid_history>ca87718023fb3210f1aa2e193a4701ed:-1589907907,45267100aefb321060aa77afa53cdc7f:-581689605,05ae65cc017b321085dba8fa98192ec6:-1998712717,e07ea98c277b3210daf60a0f875b98cb:1251926359,27ed618cdc7b32104fd4f99cfb6f3447:154106974,86dd218c8d7b32105217c9645963229a:104557812,c16d214c1c7b3210bf7716dd039e3c01:462057657,7c4d210c727b3210069503bf0e7587b7:-1364309465,eaece9c8737b3210b2d595e2b2325e13:104557812,fbbca1c87c7b32105956ca190b0a02f7:154106974,ca6cad88e47b3210a4a785dd45efbd76:-111716343,486ce588d97b32104bf0a72a51427cb3:964982614,6ffb21882c7b32104c718583bcb9bd25:966877004,0d7bad08377b32100b25fe6c96461329:893458046,f02ba9c4977b321066734d6afb452d38:716864815,502a2184757b32103edd8c5b42f921d5:1092628027,53b861c0857b321019d1c060cb64387f:-539289384</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-18 11:55:11</sys_created_on>
+        <sys_db_object display_value="" name="sys_script_include">sys_script_include</sys_db_object>
+        <sys_id>2522e486ad5b4b789d4259ae15b18809</sys_id>
+        <sys_metadata>ef86a58cc33b3210ccf9f1d4e401319a</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ManualTemplate</sys_name>
+        <sys_package display_value="Documentation API@BITBW" source="x_bitbw_document_0">3da8e074ad47721065255918e0980e97</sys_package>
+        <sys_parent/>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Documentation API@BITBW">3da8e074ad47721065255918e0980e97</sys_scope>
+        <sys_scope_delete display_value="App Doc API">8a1114e9172a44a2a5e4dfdeb83efd84</sys_scope_delete>
+        <sys_update_name>sys_script_include_ef86a58cc33b3210ccf9f1d4e401319a</sys_update_name>
+        <sys_update_version display_value="sys_script_include_ef86a58cc33b3210ccf9f1d4e401319a">8e877180c3fb3210ccf9f1d4e40131ee</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-18 11:55:11</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
