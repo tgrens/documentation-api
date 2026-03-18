@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="DELETE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description>Default admin role</description>
+        <elevated_privilege>false</elevated_privilege>
+        <federated_id/>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_984628_applica_0.admin</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>admin</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-16 11:59:06</sys_created_on>
+        <sys_id>927c9356c3cb3210ccf9f1d4e40131bf</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_984628_applica_0.admin</sys_name>
+        <sys_package display_value="Application Doc API" source="x_984628_applica_0">167c9356c3cb3210ccf9f1d4e4013182</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Application Doc API">167c9356c3cb3210ccf9f1d4e4013182</sys_scope>
+        <sys_update_name>sys_user_role_927c9356c3cb3210ccf9f1d4e40131bf</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-16 11:59:06</sys_updated_on>
+    </sys_user_role>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="">167c9356c3cb3210ccf9f1d4e4013182</application>
+        <file_path/>
+        <instance_id>98330aca1bbeb1901024eb9b2d4bcb03</instance_id>
+        <instance_name>dev229819</instance_name>
+        <name>sys_user_role_927c9356c3cb3210ccf9f1d4e40131bf</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role"><sys_user_role action="INSERT_OR_UPDATE"><assignable_by/><can_delegate>true</can_delegate><description>Default admin role</description><elevated_privilege>false</elevated_privilege><federated_id/><grantable>true</grantable><includes_roles/><name>x_984628_applica_0.admin</name><scoped_admin>false</scoped_admin><suffix>admin</suffix><sys_class_name>sys_user_role</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-02-16 11:59:06</sys_created_on><sys_id>927c9356c3cb3210ccf9f1d4e40131bf</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_984628_applica_0.admin</sys_name><sys_package display_value="Application Doc API" source="x_984628_applica_0">167c9356c3cb3210ccf9f1d4e4013182</sys_package><sys_policy/><sys_scope display_value="Application Doc API">167c9356c3cb3210ccf9f1d4e4013182</sys_scope><sys_update_name>sys_user_role_927c9356c3cb3210ccf9f1d4e40131bf</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-02-16 11:59:06</sys_updated_on></sys_user_role></record_update>]]></payload>
+        <payload_hash>945408651</payload_hash>
+        <record_name>x_984628_applica_0.admin</record_name>
+        <reverted_from/>
+        <source>d67c9356c3cb3210ccf9f1d4e40131a2</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-16 11:59:06</sys_created_on>
+        <sys_id>127c9356c3cb3210ccf9f1d4e40131d4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19c66518e3c0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-16 11:59:06</sys_updated_on>
+        <type>Role</type>
+        <update_guid>de7c93569bcb321002b72f91c1a01ad2</update_guid>
+        <update_guid_history>de7c93569bcb321002b72f91c1a01ad2:945408651</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="x_984628_applica_0.admin">7c4b390cc3fb3210ccf9f1d4e4013171</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-18 11:55:08</sys_created_on>
+        <sys_db_object display_value="" name="sys_user_role">sys_user_role</sys_db_object>
+        <sys_id>005c6ee785754e61a038997d723171e1</sys_id>
+        <sys_metadata>927c9356c3cb3210ccf9f1d4e40131bf</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_984628_applica_0.admin</sys_name>
+        <sys_package display_value="">167c9356c3cb3210ccf9f1d4e4013182</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Documentation API@BITBW">3da8e074ad47721065255918e0980e97</sys_scope>
+        <sys_scope_delete display_value="App Doc API">8a1114e9172a44a2a5e4dfdeb83efd84</sys_scope_delete>
+        <sys_update_name>sys_user_role_927c9356c3cb3210ccf9f1d4e40131bf</sys_update_name>
+        <sys_update_version display_value="sys_user_role_927c9356c3cb3210ccf9f1d4e40131bf">127c9356c3cb3210ccf9f1d4e40131d4</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-18 11:55:08</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

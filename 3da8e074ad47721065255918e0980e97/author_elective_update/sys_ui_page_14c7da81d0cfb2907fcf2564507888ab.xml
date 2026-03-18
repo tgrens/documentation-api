@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_page">
+    <sys_ui_page action="DELETE">
+        <category>general</category>
+        <client_script/>
+        <description/>
+        <direct>false</direct>
+        <endpoint>x_tg_app_doc_api_manual-template.do</endpoint>
+        <html><![CDATA[<?xml version="1.0" encoding="utf-8" ?>
+<j:jelly trim="false" xmlns:j="jelly:core" xmlns:g="glide" xmlns:j2="null" xmlns:g2="null">
+
+    <style>
+        table,
+        th,
+        td {
+            border: 1px solid black;
+            border-collapse: collapse;
+            padding: 10px;
+        }
+
+        div {
+            padding-top: 2px;
+            padding-bottom: 5px;
+        }
+    </style>
+
+    <div style="padding-left: 20px;">
+        <span style="visibility: hidden;">_CUT_HERE_</span>
+
+        <g2:evaluate object="true">
+            var application = new x_tg_app_doc_api.Application();
+        </g2:evaluate>
+
+        <g2:evaluate object="true">
+            var appInfo = application.getInfo('Current application sys_id')
+        </g2:evaluate>
+
+        <g2:no_escape>$[new x_tg_app_doc_api.HeaderRender().render(appInfo);]</g2:no_escape>
+
+        <h3>Overview</h3>
+        <g2:no_escape>$[new x_tg_app_doc_api.DescriptionRender().render(appInfo);]</g2:no_escape>
+
+        <h3>Dependencies</h3>
+        <g2:no_escape>$[
+            var dependencies = application.getDependencies(appInfo)
+            new x_tg_app_doc_api.DependencyRenderer().render(dependencies);]
+        </g2:no_escape>
+
+        <h3>Reference</h3>
+        <h4>Configuration Options</h4>
+        <g2:no_escape>$[
+            var properties = application.getProperties(appInfo)
+            new x_tg_app_doc_api.PropertyRenderer().render(properties);
+            ]</g2:no_escape>
+
+        <h4>Roles</h4>
+        <g2:no_escape>$[
+            var roles = application.getRoles(appInfo)
+            new x_tg_app_doc_api.RoleRenderer().render(roles);
+		]</g2:no_escape>
+
+        <h4>Script Includes</h4>
+        <g2:no_escape>$[
+            var scripts = application.getScriptIncludes(appInfo)
+            new x_tg_app_doc_api.ScriptIncludeRenderer().render(scripts);
+		]</g2:no_escape>
+
+	<!-- ############################################################################################### -->
+
+        <h2>Technical Release Notes</h2>
+
+        <h3>1.1.0 - TODO</h3>
+        <ol>
+            <li>[JIRA Number] JIRA Summary
+                <ul>
+                    <li>Script Include xyz implemented</li>
+                    <li>Script#function() implemented</li>
+                </ul>
+                Max Mustermann [max.mustermann@example.com]
+            </li>
+        </ol>
+
+        <span style="visibility: hidden;">_CUT_HERE_</span>
+    </div>
+</j:jelly>]]></html>
+        <name>manual-template</name>
+        <processing_script/>
+        <sys_class_name>sys_ui_page</sys_class_name>
+        <sys_created_by>Thomas.Grensemann@t-systems.com</sys_created_by>
+        <sys_created_on>2026-02-12 09:47:39</sys_created_on>
+        <sys_id>14c7da81d0cfb2907fcf2564507888ab</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_name>manual-template</sys_name>
+        <sys_package display_value="App Doc API" source="x_bitbw_document_0">3da8e074ad47721065255918e0980e97</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="App Doc API">3da8e074ad47721065255918e0980e97</sys_scope>
+        <sys_update_name>sys_ui_page_14c7da81d0cfb2907fcf2564507888ab</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-17 08:35:35</sys_updated_on>
+    </sys_ui_page>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Documentation API@BITBW">3da8e074ad47721065255918e0980e97</application>
+        <file_path/>
+        <instance_id>98330aca1bbeb1901024eb9b2d4bcb03</instance_id>
+        <instance_name>dev229819</instance_name>
+        <name>sys_ui_page_14c7da81d0cfb2907fcf2564507888ab</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_ui_page"&gt;&lt;sys_ui_page action="INSERT_OR_UPDATE"&gt;&lt;category&gt;general&lt;/category&gt;&lt;client_script/&gt;&lt;description/&gt;&lt;direct&gt;false&lt;/direct&gt;&lt;endpoint&gt;x_tg_app_doc_api_manual-template.do&lt;/endpoint&gt;&lt;html&gt;&lt;![CDATA[&lt;?xml version="1.0" encoding="utf-8" ?&gt;
+&lt;j:jelly trim="false" xmlns:j="jelly:core" xmlns:g="glide" xmlns:j2="null" xmlns:g2="null"&gt;
+
+    &lt;style&gt;
+        table,
+        th,
+        td {
+            border: 1px solid black;
+            border-collapse: collapse;
+            padding: 10px;
+        }
+
+        div {
+            padding-top: 2px;
+            padding-bottom: 5px;
+        }
+    &lt;/style&gt;
+
+    &lt;div style="padding-left: 20px;"&gt;
+        &lt;span style="visibility: hidden;"&gt;_CUT_HERE_&lt;/span&gt;
+
+        &lt;g2:evaluate object="true"&gt;
+            var application = new x_tg_app_doc_api.Application();
+        &lt;/g2:evaluate&gt;
+
+        &lt;g2:evaluate object="true"&gt;
+            var appInfo = application.getInfo('Current application sys_id')
+        &lt;/g2:evaluate&gt;
+
+        &lt;g2:no_escape&gt;$[new x_tg_app_doc_api.HeaderRender().render(appInfo);]&lt;/g2:no_escape&gt;
+
+        &lt;h3&gt;Overview&lt;/h3&gt;
+        &lt;g2:no_escape&gt;$[new x_tg_app_doc_api.DescriptionRender().render(appInfo);]&lt;/g2:no_escape&gt;
+
+        &lt;h3&gt;Dependencies&lt;/h3&gt;
+        &lt;g2:no_escape&gt;$[
+            var dependencies = application.getDependencies(appInfo)
+            new x_tg_app_doc_api.DependencyRenderer().render(dependencies);]
+        &lt;/g2:no_escape&gt;
+
+        &lt;h3&gt;Reference&lt;/h3&gt;
+        &lt;h4&gt;Configuration Options&lt;/h4&gt;
+        &lt;g2:no_escape&gt;$[
+            var properties = application.getProperties(appInfo)
+            new x_tg_app_doc_api.PropertyRenderer().render(properties);
+            ]&lt;/g2:no_escape&gt;
+
+        &lt;h4&gt;Roles&lt;/h4&gt;
+        &lt;g2:no_escape&gt;$[
+            var roles = application.getRoles(appInfo)
+            new x_tg_app_doc_api.RoleRenderer().render(roles);
+		]&lt;/g2:no_escape&gt;
+
+        &lt;h4&gt;Script Includes&lt;/h4&gt;
+        &lt;g2:no_escape&gt;$[
+            var scripts = application.getScriptIncludes(appInfo)
+            new x_tg_app_doc_api.ScriptIncludeRenderer().render(scripts);
+		]&lt;/g2:no_escape&gt;
+
+	&lt;!-- ############################################################################################### --&gt;
+
+        &lt;h2&gt;Technical Release Notes&lt;/h2&gt;
+
+        &lt;h3&gt;1.1.0 - TODO&lt;/h3&gt;
+        &lt;ol&gt;
+            &lt;li&gt;[JIRA Number] JIRA Summary
+                &lt;ul&gt;
+                    &lt;li&gt;Script Include xyz implemented&lt;/li&gt;
+                    &lt;li&gt;Script#function() implemented&lt;/li&gt;
+                &lt;/ul&gt;
+                Max Mustermann [max.mustermann@example.com]
+            &lt;/li&gt;
+        &lt;/ol&gt;
+
+        &lt;span style="visibility: hidden;"&gt;_CUT_HERE_&lt;/span&gt;
+    &lt;/div&gt;
+&lt;/j:jelly&gt;]]&gt;&lt;/html&gt;&lt;name&gt;manual-template&lt;/name&gt;&lt;processing_script/&gt;&lt;sys_class_name&gt;sys_ui_page&lt;/sys_class_name&gt;&lt;sys_created_by&gt;Thomas.Grensemann@t-systems.com&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-02-12 09:47:39&lt;/sys_created_on&gt;&lt;sys_id&gt;14c7da81d0cfb2907fcf2564507888ab&lt;/sys_id&gt;&lt;sys_mod_count&gt;7&lt;/sys_mod_count&gt;&lt;sys_name&gt;manual-template&lt;/sys_name&gt;&lt;sys_package display_value="App Doc API" source="x_bitbw_document_0"&gt;3da8e074ad47721065255918e0980e97&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="App Doc API"&gt;3da8e074ad47721065255918e0980e97&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_ui_page_14c7da81d0cfb2907fcf2564507888ab&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-02-17 08:35:35&lt;/sys_updated_on&gt;&lt;/sys_ui_page&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>-1828837015</payload_hash>
+        <record_name>manual-template</record_name>
+        <reverted_from/>
+        <source>66981612c3833210ccf9f1d4e4013128</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-17 08:35:35</sys_created_on>
+        <sys_id>7677fbe6c343f210ccf9f1d4e40131e7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19c6abd96280000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-17 08:35:35</sys_updated_on>
+        <type>UI Page</type>
+        <update_guid>b277fbe6de43f210128f082d4fbea5e6</update_guid>
+        <update_guid_history>b277fbe6de43f210128f082d4fbea5e6:-1828837015,51216352ab0f3210bd8b4fecc5dd5c8e:2026995503,ae981612bf833210068792c02862a42b:-885552566,8ead16c9eacfb2904d553d23647651da:277269001,f22896c11acfb290434892097d23b5ab:575911603,860896c115cfb290d158e674092b9d38:164692000</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-18 11:55:04</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_page">sys_ui_page</sys_db_object>
+        <sys_id>16c11516a0ee4c408249d58f8e470ee4</sys_id>
+        <sys_metadata>14c7da81d0cfb2907fcf2564507888ab</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>manual-template</sys_name>
+        <sys_package display_value="Documentation API@BITBW" source="x_bitbw_document_0">3da8e074ad47721065255918e0980e97</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Documentation API@BITBW">3da8e074ad47721065255918e0980e97</sys_scope>
+        <sys_scope_delete display_value="App Doc API">8a1114e9172a44a2a5e4dfdeb83efd84</sys_scope_delete>
+        <sys_update_name>sys_ui_page_14c7da81d0cfb2907fcf2564507888ab</sys_update_name>
+        <sys_update_version display_value="sys_ui_page_14c7da81d0cfb2907fcf2564507888ab">7677fbe6c343f210ccf9f1d4e40131e7</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-18 11:55:04</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

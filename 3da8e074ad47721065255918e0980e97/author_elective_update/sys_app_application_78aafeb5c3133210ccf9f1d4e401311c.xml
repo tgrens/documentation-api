@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_application">
+    <sys_app_application action="DELETE">
+        <active>true</active>
+        <category display_value="Custom Applications">e0355b31ef303000a61d5a3615c0fb78</category>
+        <description/>
+        <device_type>browser</device_type>
+        <hint/>
+        <name/>
+        <order>100</order>
+        <roles>admin</roles>
+        <sys_class_name>sys_app_application</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-27 06:30:28</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>78aafeb5c3133210ccf9f1d4e401311c</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Documentation API</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="App Doc API" source="x_bitbw_document_0">3da8e074ad47721065255918e0980e97</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="App Doc API">3da8e074ad47721065255918e0980e97</sys_scope>
+        <sys_update_name>sys_app_application_78aafeb5c3133210ccf9f1d4e401311c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-27 06:30:45</sys_updated_on>
+        <title>Documentation API</title>
+        <view_name/>
+    </sys_app_application>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Documentation API@BITBW">3da8e074ad47721065255918e0980e97</application>
+        <file_path/>
+        <instance_id>98330aca1bbeb1901024eb9b2d4bcb03</instance_id>
+        <instance_name>dev229819</instance_name>
+        <name>sys_app_application_78aafeb5c3133210ccf9f1d4e401311c</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_application"><sys_app_application action="INSERT_OR_UPDATE"><active>true</active><category display_value="Custom Applications">e0355b31ef303000a61d5a3615c0fb78</category><description/><device_type>browser</device_type><hint/><name/><order>100</order><roles>admin</roles><sys_class_name>sys_app_application</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-02-27 06:30:28</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>78aafeb5c3133210ccf9f1d4e401311c</sys_id><sys_mod_count>1</sys_mod_count><sys_name>Documentation API</sys_name><sys_overrides/><sys_package display_value="App Doc API" source="x_bitbw_document_0">3da8e074ad47721065255918e0980e97</sys_package><sys_policy/><sys_scope display_value="App Doc API">3da8e074ad47721065255918e0980e97</sys_scope><sys_update_name>sys_app_application_78aafeb5c3133210ccf9f1d4e401311c</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-02-27 06:30:45</sys_updated_on><title>Documentation API</title><view_name/></sys_app_application></record_update>]]></payload>
+        <payload_hash>135111352</payload_hash>
+        <record_name>Documentation API</record_name>
+        <reverted_from/>
+        <source>66981612c3833210ccf9f1d4e4013128</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-27 06:30:45</sys_created_on>
+        <sys_id>ccdab2f5c3133210ccf9f1d4e40131f0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19c9dcae5720000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-27 06:30:45</sys_updated_on>
+        <type>Application Menu</type>
+        <update_guid>0cdab2f5d91332102e476fa0c01739ef</update_guid>
+        <update_guid_history>0cdab2f5d91332102e476fa0c01739ef:135111352,fbbab2f5401332109b493fe59123148c:441292078</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Documentation API">e84bf50cc3fb3210ccf9f1d4e40131e4</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-18 11:55:07</sys_created_on>
+        <sys_db_object display_value="" name="sys_app_application">sys_app_application</sys_db_object>
+        <sys_id>09a534c07afb44ec80839eed5452b2a9</sys_id>
+        <sys_metadata>78aafeb5c3133210ccf9f1d4e401311c</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Documentation API</sys_name>
+        <sys_package display_value="Documentation API@BITBW" source="x_bitbw_document_0">3da8e074ad47721065255918e0980e97</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Documentation API@BITBW">3da8e074ad47721065255918e0980e97</sys_scope>
+        <sys_scope_delete display_value="App Doc API">8a1114e9172a44a2a5e4dfdeb83efd84</sys_scope_delete>
+        <sys_update_name>sys_app_application_78aafeb5c3133210ccf9f1d4e401311c</sys_update_name>
+        <sys_update_version display_value="sys_app_application_78aafeb5c3133210ccf9f1d4e401311c">ccdab2f5c3133210ccf9f1d4e40131f0</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-18 11:55:07</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

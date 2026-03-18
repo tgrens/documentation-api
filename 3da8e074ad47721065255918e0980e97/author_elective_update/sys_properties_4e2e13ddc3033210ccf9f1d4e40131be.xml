@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_properties">
+    <sys_properties action="DELETE">
+        <choices/>
+        <description>Document API app sys_id</description>
+        <ignore_cache>true</ignore_cache>
+        <is_private>false</is_private>
+        <name>x_tg_app_doc_api.app.sys_id</name>
+        <read_roles/>
+        <suffix>app.sys_id</suffix>
+        <sys_class_name>sys_properties</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-13 09:33:15</sys_created_on>
+        <sys_id>4e2e13ddc3033210ccf9f1d4e40131be</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_name>x_tg_app_doc_api.app.sys_id</sys_name>
+        <sys_package display_value="App Doc API" source="x_bitbw_document_0">3da8e074ad47721065255918e0980e97</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="App Doc API">3da8e074ad47721065255918e0980e97</sys_scope>
+        <sys_update_name>sys_properties_4e2e13ddc3033210ccf9f1d4e40131be</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-17 06:50:35</sys_updated_on>
+        <type>string</type>
+        <value>3da8e074ad47721065255918e0980e97</value>
+        <write_roles/>
+    </sys_properties>
+    <sys_translated_text action="DELETE" query="documentkey=4e2e13ddc3033210ccf9f1d4e40131be"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Documentation API@BITBW">3da8e074ad47721065255918e0980e97</application>
+        <file_path/>
+        <instance_id>98330aca1bbeb1901024eb9b2d4bcb03</instance_id>
+        <instance_name>dev229819</instance_name>
+        <name>sys_properties_4e2e13ddc3033210ccf9f1d4e40131be</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_properties"><sys_properties action="INSERT_OR_UPDATE"><choices/><description>Document API app sys_id</description><ignore_cache>true</ignore_cache><is_private>false</is_private><name>x_tg_app_doc_api.app.sys_id</name><read_roles/><suffix>app.sys_id</suffix><sys_class_name>sys_properties</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-02-13 09:33:15</sys_created_on><sys_id>4e2e13ddc3033210ccf9f1d4e40131be</sys_id><sys_mod_count>7</sys_mod_count><sys_name>x_tg_app_doc_api.app.sys_id</sys_name><sys_package display_value="App Doc API" source="x_bitbw_document_0">3da8e074ad47721065255918e0980e97</sys_package><sys_policy/><sys_scope display_value="App Doc API">3da8e074ad47721065255918e0980e97</sys_scope><sys_update_name>sys_properties_4e2e13ddc3033210ccf9f1d4e40131be</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-02-17 06:50:35</sys_updated_on><type>string</type><value>3da8e074ad47721065255918e0980e97</value><write_roles/></sys_properties><sys_translated_text action="delete_multiple" query="documentkey=4e2e13ddc3033210ccf9f1d4e40131be"/></record_update>]]></payload>
+        <payload_hash>-1049462218</payload_hash>
+        <record_name>x_tg_app_doc_api.app.sys_id</record_name>
+        <reverted_from/>
+        <source>66981612c3833210ccf9f1d4e4013128</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-17 06:50:35</sys_created_on>
+        <sys_id>707fd7eec34fb210ccf9f1d4e40131ae</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19c6a5d75120000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-17 06:50:35</sys_updated_on>
+        <type>System Property</type>
+        <update_guid>f87fd7ee3b4fb210c609d1f85aee30ac</update_guid>
+        <update_guid_history>f87fd7ee3b4fb210c609d1f85aee30ac:-1049462218,e63fdfae554fb210d29bb6ddeba56548:539815638,de03ab56080f32100ef1ec7710102d8b:-1566101283,6c422fd26c0f3210fb7d5511ae2b6ae4:-987279310,e17f9391cb43321072bab0c0b310fbbb:9948917,3c5ed7dd84033210f30b8bad66a057d7:198476279</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-18 11:55:05</sys_created_on>
+        <sys_db_object display_value="" name="sys_properties">sys_properties</sys_db_object>
+        <sys_id>cb4b8a0776254ca0bd6e999b3e3a65b1</sys_id>
+        <sys_metadata>4e2e13ddc3033210ccf9f1d4e40131be</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_tg_app_doc_api.app.sys_id</sys_name>
+        <sys_package display_value="Documentation API@BITBW" source="x_bitbw_document_0">3da8e074ad47721065255918e0980e97</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Documentation API@BITBW">3da8e074ad47721065255918e0980e97</sys_scope>
+        <sys_scope_delete display_value="App Doc API">8a1114e9172a44a2a5e4dfdeb83efd84</sys_scope_delete>
+        <sys_update_name>sys_properties_4e2e13ddc3033210ccf9f1d4e40131be</sys_update_name>
+        <sys_update_version display_value="sys_properties_4e2e13ddc3033210ccf9f1d4e40131be">707fd7eec34fb210ccf9f1d4e40131ae</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-18 11:55:05</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_page">
+    <sys_ui_page action="INSERT_OR_UPDATE">
+        <category>general</category>
+        <client_script/>
+        <description/>
+        <direct>false</direct>
+        <endpoint>x_bitbw_document_0_manual.do</endpoint>
+        <html><![CDATA[<?xml version="1.0" encoding="utf-8" ?>
+<j:jelly trim="false" xmlns:j="jelly:core" xmlns:g="glide" xmlns:j2="null" xmlns:g2="null">
+
+    <style>
+        table,
+        th,
+        td {
+            border: 1px solid black;
+            border-collapse: collapse;
+            padding: 10px;
+        }
+
+        div {
+            padding-top: 2px;
+            padding-bottom: 5px;
+        }
+    </style>
+
+    <div style="padding-left: 20px;">
+        <span style="visibility: hidden;">_CUT_HERE_</span>
+
+        <g2:evaluate object="true">
+            var application = new x_bitbw_document_0.Application();
+        </g2:evaluate>
+
+        <g2:evaluate object="true">
+            var appInfo = application.getInfo('3da8e074ad47721065255918e0980e97')
+        </g2:evaluate>
+
+        <g2:no_escape>$[new x_bitbw_document_0.HeaderRender().render(appInfo);]</g2:no_escape>
+
+        <h3>Overview</h3>
+        <g2:no_escape>$[new x_bitbw_document_0.DescriptionRender().render(appInfo);]</g2:no_escape>
+
+        <h3>Dependencies</h3>
+        <g2:no_escape>$[
+            var dependencies = application.getDependencies(appInfo)
+            new x_bitbw_document_0.DependencyRenderer().render(dependencies);]
+        </g2:no_escape>
+
+        <h3>Reference</h3>
+        <h4>Configuration Options</h4>
+        <g2:no_escape>$[
+            var properties = application.getProperties(appInfo)
+            new x_bitbw_document_0.PropertyRenderer().render(properties);
+            ]</g2:no_escape>
+
+        <h4>Roles</h4>
+        <g2:no_escape>$[
+            var roles = application.getRoles(appInfo)
+            new x_bitbw_document_0.RoleRenderer().render(roles);
+		]</g2:no_escape>
+
+        <h4>Script Includes</h4>
+        <g2:no_escape>$[
+            var scripts = application.getScriptIncludes(appInfo)
+            new x_bitbw_document_0.ScriptIncludeRenderer().render(scripts);
+		]</g2:no_escape>
+
+	<!-- ############################################################################################### -->
+
+        <h2>Technical Release Notes</h2>
+
+        <h3>1.0.0 - 11.02.2026</h3>
+        <ol>
+            <li>Initial version <br />
+                Thomas Grensemann [thomas.grensemann@t-systems.com]
+            </li>
+        </ol>
+
+        <h3>1.1.0 - TODO</h3>
+        <ol>
+            <li>Dependency handling optimization
+                <ul>
+                    <li>New Business Rule  ‘Add dependency’: Adds the 'Documentation API’ application as a dependency to the newly created application.</li>
+					<li>Business Rule  Copy manual’ optimized</li>
+                </ul>
+				<p>Thomas Grensemann [thomas.grensemann@t-systems.com]</p>
+            </li>
+            <li>[JIRA Nummer] JIRA Summary
+                <ul>
+                    <li>New script: xxxxxxx</li>
+					<li>New Business rule: xxxxxxx</li>
+                </ul>
+				<p>Max Mustermann [max.mustermann@example.com]</p>
+            </li>
+        </ol>
+
+        <span style="visibility: hidden;">_CUT_HERE_</span>
+    </div>
+</j:jelly>]]></html>
+        <name>manual</name>
+        <processing_script/>
+        <sys_class_name>sys_ui_page</sys_class_name>
+        <sys_created_by>Thomas.Grensemann@t-systems.com</sys_created_by>
+        <sys_created_on>2026-02-11 12:38:21</sys_created_on>
+        <sys_id>0555f134adcb721065255918e0980e22</sys_id>
+        <sys_mod_count>23</sys_mod_count>
+        <sys_name>manual</sys_name>
+        <sys_package display_value="Documentation API@BITBW" source="x_bitbw_document_0">3da8e074ad47721065255918e0980e97</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Documentation API@BITBW">3da8e074ad47721065255918e0980e97</sys_scope>
+        <sys_update_name>sys_ui_page_0555f134adcb721065255918e0980e22</sys_update_name>
+        <sys_updated_by>Thomas.Grensemann@t-systems.com</sys_updated_by>
+        <sys_updated_on>2026-02-17 07:04:42</sys_updated_on>
+    </sys_ui_page>
+</record_update>

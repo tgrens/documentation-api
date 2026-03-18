@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <active>true</active>
+        <api_name>x_bitbw_document_0.StringDecoder</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description>Converts cryptic strings back into text.</description>
+        <mobile_callable>false</mobile_callable>
+        <name>StringDecoder</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[/**
+ * @class StringnDecoder
+ * @description Converts cryptic strings back into text.
+ * @since 11/02/2026
+ * @date  11/02/2026
+ * @version 1.0.0
+ * @author Thomas Grensemann E-Mail: <thomas.grensemann@t-systems.com>
+ *
+ */
+
+class StringDecoder {
+
+    /**
+     * @description Converts an  characterSet into its original character.
+     *
+     * @param {String} _characterSet represents a set of characters
+     *
+     * @returns {String} string from a sequence of Unicode values.
+     **/
+    static entityDecode(_characterSet) {
+		const characterSet = _characterSet || '';
+        const regex = /&#(\d+);/;
+
+        // eslint-disable-next-line func-names, prefer-arrow-callback
+        return characterSet.replace(regex, function(dec) {
+            const limit = 1;
+            const exec = regex.exec(dec);
+
+            return String.fromCharCode(exec[limit]);
+        });
+    }
+
+    /**
+     * @description Decodes a string to its html characters completely.
+     *
+     * @param {String} _string String with unescaped HTML characters
+     * @returns {String}
+     **/
+    static namedEntityDecode(_string) {
+		const string = _string || '';
+
+        return string.replace(/(&\w+;)/g, (index) => {
+			return Constants.NAMED_ENTITIES[index] || '';
+		});
+    }
+}]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>Thomas.Grensemann@t-systems.com</sys_created_by>
+        <sys_created_on>2026-02-11 07:47:03</sys_created_on>
+        <sys_id>f4023830ad87721065255918e0980e0f</sys_id>
+        <sys_mod_count>9</sys_mod_count>
+        <sys_name>StringDecoder</sys_name>
+        <sys_package display_value="Documentation API@BITBW" source="x_bitbw_document_0">3da8e074ad47721065255918e0980e97</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Documentation API@BITBW">3da8e074ad47721065255918e0980e97</sys_scope>
+        <sys_update_name>sys_script_include_f4023830ad87721065255918e0980e0f</sys_update_name>
+        <sys_updated_by>Thomas.Grensemann@t-systems.com</sys_updated_by>
+        <sys_updated_on>2026-02-16 11:36:53</sys_updated_on>
+    </sys_script_include>
+</record_update>
